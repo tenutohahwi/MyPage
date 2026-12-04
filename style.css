@@ -7,7 +7,7 @@
 .app-icons{display:flex;align-items:center;gap:12px;flex-shrink:0}
 
 .card-action{align-self:flex-start;padding:8px 12px;border-radius:8px;background:#edf2ff;color:#3456d6}
-.card-action + .card-action{margin-top:8px}
+.store-link + .card-action{margin-top:8px}
 .card-action span{color:inherit}
 @media(hover:hover){.card-action:hover{background:#dfe8ff}}
 
